@@ -2,7 +2,7 @@ import java.util.Random;
 
 public class Sorter {
 
-    // Пузырьковая сортировка (Basic Sort) [cite: 16, 28]
+    // Пузырьковая сортировка (Basic Sort)
     public void basicSort(int[] arr) {
         int n = arr.length;
         for (int i = 0; i < n - 1; i++) {
@@ -17,7 +17,7 @@ public class Sorter {
         }
     }
 
-    // Пирамидальная сортировка (Advanced Sort / Heap Sort) [cite: 20, 29]
+    // Пирамидальная сортировка (Advanced Sort / Heap Sort)
     public void advancedSort(int[] arr) {
         int n = arr.length;
 
@@ -51,7 +51,7 @@ public class Sorter {
         }
     }
 
-    // Метод для создания случайного массива [cite: 31]
+    // Метод для создания случайного массива
     public int[] generateRandomArray(int size) {
         Random rd = new Random();
         int[] arr = new int[size];
@@ -61,7 +61,7 @@ public class Sorter {
         return arr;
     }
 
-    // Метод для вывода массива на экран [cite: 30]
+    // Метод для вывода массива на экран
     public void printArray(int[] arr) {
         for (int i : arr) {
             System.out.print(i + " ");
